@@ -1,0 +1,7 @@
+LIBRARY	"SCardModule"
+DESCRIPTION 'SmartCard DLL'
+
+EXPORTS
+	;Explicit exports can go here
+		MyExportFunction		@1  Private
+		ObjectDeleteFunction	@2	Private
